@@ -5,7 +5,7 @@ description: |
   On May 26, 2025, I presented results from almost two years of work at the Istituto Superiore di Sanità in Rome, focusing on pre- and post-intervention data regarding HPV and STI knowledge among secondary school students. The data contribute to current discussions on public health, adolescent education, and preventive strategies.
 date: 2025-05-26  
 categories: [Public Health, Biostatistics, HPV, Conference, Education]  
-image: iss-talk.png  
+image: iss-talk.webp  
 comments:
   giscus:
     repo: erikdeluca/erikdeluca.github.io
