@@ -24,22 +24,15 @@ website:
       - href: about.qmd
         text: About
   page-footer:
-    background: light # or `dark`
+    background: light
     left: |
       DE LUCA ERIK, P.IVA: IT01401250327 <br>
       Sede legale: Via dei Giardini, 50 - 34146 - Trieste
     center: |
-      Copyright 2024, Erik De Luca 
+      Copyright 2026, Erik De Luca <br>
+      This website is cookie-free · [Public Stats](https://stats.erikdeluca.it){target=_blank} · [Privacy Policy](/privacy.qmd)
     right: |
       This website is built with {{< fa heart title="a heart" >}}, [{{< fa brands github title="GitHub octocat logo" >}}](https://github.com/erikdeluca/erikdeluca.github.io){target=_blank}, [{{< fa brands r-project title="R Project" >}}](https://www.r-project.org/about.html){target=_blank} and [Quarto](https://quarto.org/){target=_blank}
-  cookie-consent:
-    type: implied
-    # style: headline
-    palette: light
-    # storage: cookies
-  google-analytics:
-    tracking-id: G-X7MSMF2M7M
-    anonymize-ip: true
   # for sharing links  of my website
   open-graph: true
 
