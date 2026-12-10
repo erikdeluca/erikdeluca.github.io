@@ -5,7 +5,7 @@ description: |
 author: Erik De Luca
 date: "2023-10-15"
 categories: [Finance, Time Series, Competition, Optimization]
-image: logo_MIPC_Asset_Allocator.png
+image: logo_MIPC_Asset_Allocator.webp
 draft: false
 comments:
   giscus:
@@ -17,7 +17,7 @@ comments:
     mapping: pathname
 ---
 
-![](data/first_image_MIPC_Asset_Allocator.png){width="0%"}
+![](data/first_image_MIPC_Asset_Allocator.webp){width="0%"}
 [International competition](https://www.mcgill.ca/desautels/initiatives-institutes/sustainable-growth-initiative-sgi/mcgill-international-portfolio-challenge) for the best portfolio in a fund plan, organized by [McGill University](https://www.mcgill.ca/), Canada.
 
 My aim was to find the best weights that could be used by a pension fund. The portfolio is composed by REITS, Commodities, CAT BOND, Dividends, Short term bonds, Cash and Inflation linked.
