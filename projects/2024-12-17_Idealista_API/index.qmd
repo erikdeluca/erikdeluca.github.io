@@ -23,43 +23,33 @@ Moreover, we will create a map with the location of the houses for sale, to get 
 
 ## Get the Data
 
-```{r import libraries, warning=FALSE, message=FALSE}
-librerie = c(
-  "jsonlite",
-  "httr", # for the API
-  "scales",
-  "ggplot2",
-  "leaflet", # for the map
-  "RColorBrewer", # for the map
-  "doParallel",
-  "parallel",
-  # "reticulate", 
-  "tidymodels",
-  "tidyverse",
-  "plotly",
-  "randomForest" # for na.roughfix
-)
+```{r import libraries}
+#| warning: false
 
-# OLD function
-Install_And_Load <- function(packages) {
-  k <- packages[!(packages %in% installed.packages()[,"Package"])];
-  if(length(k))
-  {install.packages(k, repos='https://cran.rstudio.com/');}
 
-  for(package_name in packages)
-  {library(package_name,character.only=TRUE, quietly = TRUE);}
-}
+library("here")
+library("jsonlite")
+library("httr") # for the API
+library("scales")
+library("ggplot2")
+library("leaflet") # for the map
+library("RColorBrewer") # for the map
+library("doParallel")
+library("parallel")
+library("tidymodels")
+library("tidyverse")
+library("plotly")
+library("randomForest")# for na.roughfix
 
-# pak::pak(librerie)
 
 # the tidyverse functions are used instead of the others in case of same name
 # for two functions
 # conflicted::conflict_prefer_all("tidyverse")
-conflicted::conflict_prefer_all("dplyr")
-conflicted::conflict_prefer_all("ggplot2")
+conflicted::conflict_prefer_all("dplyr", quiet = TRUE)
+conflicted::conflict_prefer_all("ggplot2", quiet = TRUE)
 
+root_project <- "projects/2024-12-17_Idealista_API"
 
-Install_And_Load(librerie)
 
 theme_set(theme_minimal())
 
@@ -69,16 +59,17 @@ thematic::thematic_rmd()
 To access the idealista APIs we need to obtain the credentials.
 You can get them by registering on the [idealista website](https://developers.idealista.com/access-request).
 
-```{r connect idealista, eval = FALSE}
+```{r connect idealista}
+#| eval: FALSE
+
 # parametri in input
 
 # nuove credenziali
 
-consumer_key = readRDS("keys/consumer_key.rds")
-consumer_secret = readRDS("keys/consumer_secret.rds")
+consumer_key = readRDS(here::here(root_project, "keys/consumer_key.rds"))
+consumer_secret = readRDS(here::here(root_project, "keys/consumer_secret.rds"))
 # saveRDS(consumer_key, file = "keys/consumer_key.rds")
 # saveRDS(consumer_secret, file = "keys/consumer_secret.rds")
-
 
 #Use basic authentication
 secret <- jsonlite::base64_enc(paste(consumer_key, consumer_secret, sep = ":"))
@@ -87,7 +78,7 @@ req <- httr::POST("https://api.idealista.com/oauth/token",
                     #"Authorization" = paste("Basic", gsub("n", "", secret)),
                     "Authorization" = paste("Basic", secret, sep = " "),
                     "Content-Type" = 
-                      "application/x-www-form-urlencoded;charset=utf-8"
+                      "application/x-www-folibrerierm-urlencoded;charset=utf-8"
                   ),
                   body = "grant_type=client_credentials"
 )
@@ -147,7 +138,9 @@ Once the data are downloaded and extracted from JSON, we'll get the lists that h
 The problem araises becuase inside the lists are present other lists nested and not for each ad but only for someone.
 So that we create an empty matrix with the unique items number for ads as columns and the number of rows equal to the number of ads.
 
-```{r, eval = FALSE}
+```{r}
+#| eval: FALSE
+
 pagina = 100
 
 for(z in 1:pagina)
@@ -211,7 +204,7 @@ for(z in 1:pagina)
           m[r,names(cont_raw[[1]][[r]][[c]])[k]] = cont_raw[[1]][[r]][[c]][[k]]
       }else{
         tryCatch(
-          {
+          {projects/2024-12-17_Idealista_API/data/data_TS_24_12
             m[r,names(cont_raw[[1]][[r]][c])] = 
               ifelse(length(cont_raw[[1]][[r]][[c]][[1]])>1,
                      cont_raw[[1]][[r]][[c]][[1]][[1]],
@@ -247,7 +240,7 @@ saveRDS(data, "data/data_TS_24_12")
 In order to avoid making further requests to the site, previously collected data are retrieved and the previous code is not executed.
 
 ```{r import data}
-data = readRDS(file = "data/data_TS_24_12")
+data = readRDS(here::here(root_project, "data/data_TS_24_12"))
 data |> 
   # reorder columns
   select(
@@ -550,11 +543,11 @@ data %>%
 
 Visualize the features with NA and from that understand how to manipulate them.
 
-```{r}
+```{r missing plot}
 DataExplorer::plot_missing(data, missing_only = T, ggtheme = theme_minimal())
 ```
 
-```{r}
+```{r missing selection}
 data |> 
   select(
     # select only columns with less than 80% of NAs
@@ -576,7 +569,7 @@ I develop an easy model to figure out how the variables for an ad influence the 
 I will use the `{tidymodels}` framework to deal it.
 The dataset will be splitted into 2 dataset, one for training and one for testing.
 
-```{r}
+```{r training and test}
 set.seed(1)
 # data |> glimpse()
 data_split = initial_split(data, prop = .8, strata = city_area)
@@ -589,7 +582,7 @@ I use a penalized linear regression via `{glmnet}` package.
 I create a grid of parameters for `penalty` and `mixture` and I'll train a model for each combination of parameters.
 After that I'll estimate the metrics of the models and I'll choice the best one based on RMSE (Root Mean Square Error).
 
-```{r}
+```{r set model}
 # set the model
 mod <- linear_reg(
   penalty = tune(),
@@ -597,7 +590,7 @@ mod <- linear_reg(
   ) |> 
   set_engine("glmnet")
 
-data_grid <- grid_regular(penalty(c(5, 0)),
+data_grid <- grid_regular(penalty(c(0, 5)),
                           mixture(c(0, 1)),
                           levels = 30)
 
@@ -608,7 +601,7 @@ data_folds <- vfold_cv(data_train, v = 10)
 
 In the recipe, there is the formula and the pre process rules. I remove all columns with low variance and group less common levels of the factor variables. For the nominal predictors who are NA I assign the unknown category while for numeric ones I impute the median of the category.
 
-```{r}
+```{r set recipe}
 # set the recipe
 rec <- recipe(price ~ ., data = data) |> 
   # these items won't be bake. They could be useful for the future analysis
@@ -720,7 +713,9 @@ predictions
 
 
 
-```{r plot predictions, warning=FALSE}
+```{r plot predictions}
+#| warning: false
+
 plot <-
   predictions |> 
   left_join(
