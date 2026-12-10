@@ -50,7 +50,10 @@ format:
     code-fold: true
     df-print: paged
     warnings: false
-    include-in-header: analytics.html     
+    lang: en
+    include-in-header: 
+     - analytics.html
+     - schema.html   
 
 execute:
   freeze: auto
