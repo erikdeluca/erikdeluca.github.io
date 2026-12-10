@@ -16,3 +16,6 @@
 /.luarc.json
 
 **/*.quarto_ipynb
+
+.venv/
+uv.lock

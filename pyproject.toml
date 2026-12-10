@@ -1,0 +1,12 @@
+[project]
+name = "erikdeluca-github-io"
+version = "0.1.0"
+description = "Personal website and portfolio built with Quarto"
+readme = "README.md"
+authors = [
+    { name = "Erik De Luca", email = "info@de-luca.it" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=11.0.0",
+]

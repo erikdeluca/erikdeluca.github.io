@@ -1,14 +1,17 @@
 ---
 title: Biostatistician Interview
-subtitle: Analysis of an oncological dataset 
+subtitle: Analysis of an oncological dataset
 description: |
   Analyzing a dataset related to lung cancer patients to demonstrate my skills in data analysis and statistical modeling
-date: 2025-03-10  
-categories: [Biostatistics, Survival Analysis, Interview, Revealjs]  
-image: logo.png  
+date: 2025-03-10
+categories: [Biostatistics, Survival Analysis, Interview, Revealjs]
+image: logo.png
+resources:
+  - "akkodis interview.html"
+  - "akkodis interview_files/"
 comments:
   giscus:
-    repo: erikdeluca/erpikdeluca.github.io
+    repo: erikdeluca/erikdeluca.github.io
     repo-id: R_kgDONcJGag
     category: Announcements
     category-id: DIC_kwDONcJGas4Cmzjk
@@ -23,9 +26,9 @@ This article provides an overview of the technical project I completed as part o
 
 ## Interactive Slides
 
-[{{< fa newspaper >}} Full Screen Slides](akkodis%20interview.html#/title-slide){.btn target="_blank"}
+[{{< fa newspaper >}} Full Screen Slides](akkodis-interview.html#/title-slide){.btn target="_blank"}
 
-<iframe src="akkodis%20interview.html#/title-slide" width="100%" height="600px"></iframe>
+<iframe src="akkodis interview.html#/title-slide" width="100%" height="600px"></iframe>
 
 ## Project Description
 

@@ -1,0 +1,69 @@
+---
+title: "Privacy Policy"
+toc: true
+---
+
+*Last updated: December 2026*
+
+This page describes how personal data is processed when you visit **erikdeluca.it** and interact with its hosted projects and interactive dashboards, in accordance with Regulation (EU) 2016/679 (**GDPR**) and Italian Legislative Decree 196/2003 (as amended).
+
+## 1. Data Controller
+
+**Erik De Luca**  
+Freelance Biostatistician & Actuary  
+VAT No. (P.IVA): `IT01401250327`  
+Registered Office: Via dei Giardini, 50 – 34146 – Trieste (TS), Italy  
+Contact Email: `info@de-luca.it`
+
+## 2. Types of Data Processed, Purposes, and Legal Bases
+
+### a) Browsing Data and Technical Logs (Website & Self-Hosted Dashboards)
+When you access **erikdeluca.it** or the interactive **Python Streamlit** and **R Shiny** applications (such as the Blood Donors forecasting dashboard and the Life Insurance Portfolio dashboard), the underlying network and container infrastructure automatically processes technical connection data, including IP address, browser user-agent, request timestamps, and technical runtime output (`stdout`/`stderr` container logs).
+
+* **Purpose:** Content delivery, HTTP/WebSocket session stability, network security, and troubleshooting.
+* **Legal basis:** Legitimate interest of the Data Controller (Art. 6(1)(f) GDPR) and technical necessity to provide the requested service.
+* **Retention:** Interactive dashboards run in isolated Docker containers on a self-hosted Raspberry Pi server located in Italy without persistent application log files. Container runtime logs are capped by automatic size-based rotation (maximum 30 MB total across rotated files) so older entries are automatically overwritten and deleted, unless longer retention is required to investigate security incidents.
+
+### b) Interactive Dashboard Inputs
+Any parameters, sliders, or filters selected while using the hosted Streamlit or Shiny dashboards are processed exclusively in volatile session memory (RAM) on the self-hosted server in Italy to compute actuarial simulations, statistical models, and visualizations in real time. No user inputs are saved permanently or used for profiling.
+
+### c) Privacy-Friendly Web Statistics (GoatCounter)
+This website uses **GoatCounter** (`stats.erikdeluca.it`) to measure aggregated page views and referral sources without tracking individual visitors. GoatCounter does not use cookies or persistent browser storage, nor does it store raw IP addresses or create cross-site user profiles.
+
+* **Purpose:** Measuring overall readership and improving website content while preserving visitor privacy.
+* **Legal basis:** Legitimate interest of the Data Controller (Art. 6(1)(f) GDPR).
+
+### d) Cookies
+
+This website doesn't contain cookies. Your data won't be sold to third parties.
+
+### e) Voluntary Communications
+If you contact me at `info@de-luca.it`, your email address and any personal data included in your message will be processed solely to respond to your inquiry or evaluate potential professional collaborations. Your data will be stored only in Europe by **MailBox** (mailbox.org).
+
+* **Legal basis:** Performance of pre-contractual measures at your request (Art. 6(1)(b) GDPR) or legitimate interest in replying to inquiries (Art. 6(1)(f) GDPR).
+* **Retention:** For the time strictly necessary to handle the inquiry and, where a professional engagement follows, in compliance with statutory tax and accounting obligations.
+
+## 3. Hosting, Infrastructure, and Third-Party Services
+
+To operate this website and its interactive applications, the following technical providers are used:
+
+* **GitHub Pages (GitHub, Inc.):** Hosts the static website files generated with Quarto (`erikdeluca.it`).
+* **Cloudflare, Inc.:** Provides DNS resolution, edge security/proxy protection, and **Cloudflare Tunnel** (`cloudflared`) to securely connect the Docker containers running on the self-hosted Raspberry Pi server in Italy without exposing the host network directly.
+* **GoatCounter:** Cookieless web analytics service used for aggregated, non-invasive traffic counts.
+* **Interactive Map Tiles (Leaflet / external tile providers):** Certain project pages render interactive maps whose tiles are fetched from external tile servers, which receive the visitor's IP address upon page load.
+* **External Links (LinkedIn, GitHub, ORCID):** Outbound links do not transmit data until clicked; once you leave this website, the respective third-party privacy policies apply.
+* **Mail Server:** Any mail sent to `info@de-luca.it` will be stored in **MailBox**'s servers based in Germany. 
+
+Where data is processed by US-based providers (GitHub, Cloudflare), transfers rely on the **EU–U.S. Data Privacy Framework (DPF)** and/or Standard Contractual Clauses (SCCs) pursuant to Articles 45–46 GDPR.
+
+## 4. Your Rights Under the GDPR
+
+Under Articles 15–22 of the GDPR, you have the right to:
+
+* Obtain confirmation as to whether personal data concerning you is being processed and access that data;
+* Request rectification of inaccurate data or erasure ("right to be forgotten");
+* Request restriction of processing or object to processing based on legitimate interest;
+* Withdraw consent at any time without affecting the lawfulness of processing carried out before withdrawal;
+* Lodge a complaint with the Italian Data Protection Authority (**Garante per la protezione dei dati personali** – [www.garanteprivacy.it](https://www.garanteprivacy.it)).
+
+To exercise any of these rights, please write to `info@de-luca.it`.
