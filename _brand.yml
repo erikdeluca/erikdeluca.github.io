@@ -1,19 +1,92 @@
+meta:
+  name: Erik De Luca
+  link: https://erikdeluca.it
+
 logo:
   images:
     hex-favicon:
       path: assets/logos/favicon-hex.svg
-      alt: "Erik De Luca monogram"
+      alt: "Erik De Luca Gaussian hex monogram"
     hex-plum:
       path: assets/logos/hex-edl-plum.svg
       alt: "EDL hex sticker"
     hex-paper:
       path: assets/logos/hex-edl-paper.svg
       alt: "EDL hex sticker"
-    wordmark:
-      path: assets/logos/wordmark-general.svg
+    wordmark-light:
+      path: assets/wordmark/wordmark-general-light.svg
+      alt: "Erik De Luca"
+    wordmark-dark:
+      path: assets/wordmark/wordmark-general-dark.svg
       alt: "Erik De Luca"
   small: hex-favicon
-  medium: wordmark
+  medium:
+    light: wordmark-light
+    dark: wordmark-dark
   large:
-    light: hex-plum   # mostrato su temi/sfondi chiari
-    dark: hex-paper   # mostrato su temi/sfondi scuri
+    light: hex-plum
+    dark: hex-paper
+
+color:
+  palette:
+    paper: "#FAF9F8"
+    ink: "#1C191B"
+    plum: "#6B3E54"
+    plum-dark: "#4D2B3C"
+    slate: "#2F6B7E"
+    slate-light: "#8AB0BC"
+    sage: "#4A7856"
+    sage-soft: "#E8EFE9"
+    muted: "#6E676B"
+    hairline: "#E6E2E4"
+  foreground: ink
+  background: paper
+  primary: plum
+  secondary: sage-soft
+  tertiary: slate
+  info: slate
+  success: sage
+
+typography:
+  fonts:
+    - family: Bitter
+      source: file
+      files:
+        - path: assets/fonts/Bitter-VariableFont_wght.woff2
+          weight: 100..900
+          style: normal
+        - path: assets/fonts/Bitter-Italic-VariableFont_wght.woff2
+          weight: 100..900
+          style: italic
+    - family: Hanken Grotesk
+      source: file
+      files:
+        - path: assets/fonts/HankenGrotesk-VariableFont_wght.woff2
+          weight: 100..900
+          style: normal
+        - path: assets/fonts/HankenGrotesk-Italic-VariableFont_wght.woff2
+          weight: 100..900
+          style: italic
+    - family: IBM Plex Mono
+      source: file
+      files:
+        - path: assets/fonts/IBMPlexMono-Regular.woff2
+          weight: 400
+          style: normal
+        - path: assets/fonts/IBMPlexMono-SemiBold.woff2
+          weight: 600
+          style: normal
+  base:
+    family: Hanken Grotesk
+    size: 16px
+    line-height: 1.65
+  headings:
+    family: Bitter
+    weight: 600
+    color: ink
+  monospace:
+    family: IBM Plex Mono
+    size: 0.9em
+  link:
+    color: slate
+    decoration: underline
