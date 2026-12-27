@@ -70,6 +70,18 @@ body.quarto-dark .navbar {
   width: auto;
 }
 
+body.quarto-dark .navbar-brand {
+  background-image: url("/assets/wordmark/wordmark-general-dark.svg");
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-origin: content-box;
+  background-size: contain;
+
+  img.navbar-logo {
+    opacity: 0;
+  }
+}
+
 body.quarto-dark .navbar .nav-link,
 body.quarto-dark .navbar .quarto-color-scheme-toggle {
   color: rgba($edl-paper, 0.9) !important;
