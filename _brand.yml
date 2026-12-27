@@ -1,0 +1,19 @@
+logo:
+  images:
+    hex-favicon:
+      path: assets/logos/favicon-hex.svg
+      alt: "Erik De Luca monogram"
+    hex-plum:
+      path: assets/logos/hex-edl-plum.svg
+      alt: "EDL hex sticker"
+    hex-paper:
+      path: assets/logos/hex-edl-paper.svg
+      alt: "EDL hex sticker"
+    wordmark:
+      path: assets/logos/wordmark-general.svg
+      alt: "Erik De Luca"
+  small: hex-favicon
+  medium: wordmark
+  large:
+    light: hex-plum   # mostrato su temi/sfondi chiari
+    dark: hex-paper   # mostrato su temi/sfondi scuri
