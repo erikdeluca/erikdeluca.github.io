@@ -52,8 +52,6 @@ root_project <- "projects/2024-12-17_Idealista_API"
 
 
 theme_set(theme_minimal())
-
-thematic::thematic_rmd()
 ```
 
 To access the idealista APIs we need to obtain the credentials.
