@@ -53,19 +53,40 @@ typography:
       source: file
       files:
         - path: assets/fonts/Bitter-VariableFont_wght.woff2
-          weight: 100..900
+          weight: 400
+          style: normal
+        - path: assets/fonts/Bitter-VariableFont_wght.woff2
+          weight: 600
+          style: normal
+        - path: assets/fonts/Bitter-VariableFont_wght.woff2
+          weight: 700
           style: normal
         - path: assets/fonts/Bitter-Italic-VariableFont_wght.woff2
-          weight: 100..900
+          weight: 400
+          style: italic
+        - path: assets/fonts/Bitter-Italic-VariableFont_wght.woff2
+          weight: 600
           style: italic
     - family: Hanken Grotesk
       source: file
       files:
         - path: assets/fonts/HankenGrotesk-VariableFont_wght.woff2
-          weight: 100..900
+          weight: 400
+          style: normal
+        - path: assets/fonts/HankenGrotesk-VariableFont_wght.woff2
+          weight: 500
+          style: normal
+        - path: assets/fonts/HankenGrotesk-VariableFont_wght.woff2
+          weight: 600
+          style: normal
+        - path: assets/fonts/HankenGrotesk-VariableFont_wght.woff2
+          weight: 700
           style: normal
         - path: assets/fonts/HankenGrotesk-Italic-VariableFont_wght.woff2
-          weight: 100..900
+          weight: 400
+          style: italic
+        - path: assets/fonts/HankenGrotesk-Italic-VariableFont_wght.woff2
+          weight: 600
           style: italic
     - family: IBM Plex Mono
       source: file

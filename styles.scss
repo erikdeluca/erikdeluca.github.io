@@ -1,168 +1,262 @@
 /*-- scss:defaults --*/
 
-// Fonts
-@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Parkinsans:wght@300..800&display=swap');
-// set the font variables
-$figtree: 'Figtree', sans-serif; 
-$parkinsans: 'Parkinsans', sans-serif; 
+$edl-paper:       #FAF9F8;
+$edl-ink:         #1C191B;
+$edl-plum:        #6B3E54;
+$edl-plum-dark:   #4D2B3C;
+$edl-plum-tint:   #DFD3D8; // Intensità riquadro "Pro" (Navbar & Footer)
+$edl-plum-border: #CBBAC2;
+$edl-slate:       #2F6B7E;
+$edl-sage:        #4A7856;
+$edl-sage-tint:   #E4EAE5; // Intensità riquadri "Basic/Enterprise" (Card)
+$edl-sage-btn:    #B7C8BA; // Pulsanti secondari (come "Get Started")
+$edl-sage-border: #CDD9CF;
+$edl-muted:       #5A5357;
+$edl-hairline:    #E2DDE0;
 
-// Colorsx  
-$federal-blue: #03045eff;
-$marian-blue: #023e8aff;
-$marian-blue-light: #225eaaff;
-$honolulu-blue: #0077b6ff;
-$blue-green: #0096c7ff;
-$pacific-cyan: #00b4d8ff;
-$vivid-sky-blue: #48cae4ff;
-$non-photo-blue: #90e0efff;
-$non-photo-blue-2: #ade8f4ff;
-$light-cyan: #f2fbfe;
-$white: #ffffffff;
-$rich-black: #00171fff;
-$prussian-blue: #003459ff;
-$cerulean: #007ea7ff;
-$picton-blue: #00a8e8ff;
+// Navbar e Footer identici e ben distinti dallo sfondo
+$body-bg:         $edl-paper;
+$body-color:      $edl-ink;
+$link-color:      $edl-slate;
+$navbar-bg:       $edl-plum-tint;
+$navbar-fg:       $edl-ink;
+$navbar-hl:       $edl-plum;
+$footer-bg:       $edl-plum-tint;
+$footer-fg:       $edl-ink;
 
-// Base document colors
-// navbar
-$navbar-bg: $marian-blue;
-$navbar-fg: $white; 
-$navbar-hl: $light-cyan;
-$title-block-bg: $marian-blue-light;
-// body
-$body-bg: $white;
-$body-color: $prussian-blue;
-$footer-bg: $marian-blue; 
-$link-color: $prussian-blue;
-// botton
-$btn-bg: $marian-blue-light;
-$btn-color: $white;
-$btn-border-color: $marian-blue-light;
-
-// Inline code
-$code-bg: $light-cyan;
-$code-color: $honolulu-blue;//$burnt-orange; 
-
-// Code blocks
-$code-block-bg: $light-cyan;
+$code-bg:         #EFEAEC;
+$code-color:      $edl-plum;
+$code-block-bg:   #F2EEF0;
+$btn-border-radius: 0.4rem;
 
 /*-- scss:rules --*/
 
-/* ELEMENT SELECTORS */
-
-quarto-document-content {
-  font-family: $figtree;
-  font-size: 1.2em;
-  color: $body-color;
-  background-color: $body-bg;
+h1, h2, h3, h4, h5, h6,
+.card-title,
+.listing-title {
+  font-family: "Bitter", Georgia, serif;
+  color: $edl-ink;
+  letter-spacing: -0.01em;
 }
 
-quarto-document-content h1, quarto-document-content h2, quarto-document-content h3, quarto-document-content h4, quarto-document-content h5, quarto-document-content h6 {
-  font-family: $parkinsans;
-  color: $federal-blue;
+#quarto-document-content a {
+  color: $edl-slate;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: $edl-plum;
+  }
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: $parkinsans;
-  color: $federal-blue;
+// Navbar & Footer coordinati (identici tra loro)
+.navbar {
+  background-color: $edl-plum-tint !important;
+  border-bottom: 1px solid $edl-plum-border;
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
 }
 
-.card-title {
-  font-family: $parkinsans;
-  color: $federal-blue;
+.navbar-brand img,
+.navbar-logo {
+  height: 36px;
+  max-height: 36px;
+  width: auto;
 }
 
-// footnote
-quarto-document-content .footnote {
-  font-size: 0.8em;
-  color: $white;
-  background-color: $footer-bg;
-}
+.navbar .nav-link,
+.navbar .quarto-color-scheme-toggle,
+.navbar #quarto-search .aa-DetachedSearchButton {
+  color: $edl-ink !important;
+  font-family: "Hanken Grotesk", sans-serif;
+  font-weight: 500;
 
-quarto-document-content a {
-  color: $link-color;
-}
-
-quarto-document-content a:hover {
-  color: $marian-blue;
-}
-
-quarto-document-content p code {
-  background-color: $code-bg;
-  color: $code-color;
-  padding: 0.2em;
-  border-radius: 0.2em;
-}
-
-quarto-document-content pre code {
-  background-color: $code-block-bg;
-  color: $code-color;
-  padding: 0.2em;
-  border-radius: 0.2em;
-}
-
-quarto-document-content blockquote {
-  border-left: 5px solid $marian-blue;
-  padding-left: 1em;
-  margin-left: 0;
-}
-
-quarto-document {
-  font-family: $figtree;
-  font-size: 1.2em;
-  color: $body-color;
-  background-color: $body-bg;
-}
-
-.menu-text span {
-  font-family: $parkinsans;
-  color: $body-color;
-}
-
-.quarto-header {
-  background-color: $navbar-bg;
+  &:hover,
+  &.active {
+    color: $edl-plum !important;
+  }
 }
 
 .nav-footer {
-  background-color: $footer-bg;
+  background-color: $edl-plum-tint !important;
+  border-top: 1px solid $edl-plum-border;
+  font-size: 0.88rem;
+  color: $edl-ink;
+
+  a {
+    color: $edl-slate;
+    text-decoration: none;
+
+    &:hover {
+      color: $edl-plum;
+      text-decoration: underline;
+    }
+  }
 }
 
-/* Only background in the block and not in the whole header
-#title-block-header {
-  background-color: $title-block-bg;
-}
-*/
+// Card (Projects & Publications) con tinta salvia stile Realtime Colors
+.quarto-grid-item,
+.card {
+  background-color: $edl-sage-tint;
+  border: 1px solid $edl-sage-border;
+  border-radius: 0.65rem;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
 
-.btn {
-  background-color: $btn-bg;
-  color: $btn-color;
-  border-color: $btn-border-color;
+  &:hover {
+    background-color: $edl-plum-tint;
+    border-color: $edl-plum-border;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba($edl-ink, 0.06);
+  }
 }
 
-// Coockies policy
-.termsfeed-com---palette-light .cc-nb-reject {
-    color: #fff;
-    background-color: $blue-green;
+.quarto-listing-category .category,
+.listing-categories .listing-category {
+  background-color: $edl-sage-btn;
+  color: $edl-ink;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.2rem 0.7rem;
+  text-transform: none;
+
+  &:hover,
+  &.active {
+    background-color: $edl-plum;
+    color: $edl-paper;
+  }
 }
-.termsfeed-com---palette-light .cc-nb-okagree {
-    color: #fff;
-    background-color: $honolulu-blue;
+
+// Callout, Blockquote, Codice e Bottoni
+blockquote,
+.blockquote {
+  border-left: 3px solid $edl-plum;
+  padding-left: 1rem;
+  color: $edl-muted;
 }
-.termsfeed-com---palette-light .cc-nb-changep {
-    background-color: $blue-green;
-    color: #fff;
+
+.callout {
+  background-color: $edl-sage-tint;
+  border-color: $edl-sage;
 }
-.termsfeed-com---palette-light.termsfeed-com---nb {
-    background-color: $light-cyan;
-    color: $honolulu-blue;
+
+p code,
+li code {
+  background-color: $code-bg;
+  color: $code-color;
+  padding: 0.15em 0.35em;
+  border-radius: 0.25rem;
+  font-size: 0.88em;
 }
-.termsfeed-com---palette-light.termsfeed-com---nb {
-    // background-color: #fafeffee;
-    background-color: $light-cyan;
+
+div.sourceCode {
+  background-color: $code-block-bg;
+  border: 1px solid $edl-hairline;
+  border-radius: 0.4rem;
 }
-.termsfeed-com---palette-light .cc-nb-text {
-    color: $honolulu-blue;
+
+.btn-primary {
+  background-color: $edl-plum;
+  border-color: $edl-plum;
+  color: $edl-paper;
+
+  &:hover {
+    background-color: $edl-plum-dark;
+    border-color: $edl-plum-dark;
+  }
 }
-.termsfeed-com---palette-light .cc-nb-title {
-    color: $prussian-blue;
+
+// Homepage (About Jolla)
+.quarto-about-jolla {
+  .about-image {
+    border: 3px solid $edl-plum;
+    padding: 3px;
+    background-color: $edl-paper;
+  }
+
+  .about-contents {
+    max-width: 68ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-links {
+    gap: 0.75rem;
+  }
+
+  .about-link {
+    background-color: $edl-sage-btn;
+    color: $edl-ink !important;
+    border: 1px solid transparent !important;
+    border-radius: 0.45rem;
+    padding: 0.5rem 1rem;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-weight: 500;
+    text-decoration: none !important;
+    transition: background-color 0.15s ease, color 0.15s ease;
+
+    &:hover {
+      background-color: $edl-plum;
+      color: $edl-paper !important;
+    }
+  }
+}
+
+// =========================================================
+// 7. Pulsanti nei contenuti, categorie articolo e callout
+// =========================================================
+#quarto-document-content a.btn:not(.code-copy-button),
+#title-block-header a.btn {
+  background-color: $edl-sage-btn;
+  color: $edl-ink !important;
+  border: 1px solid transparent;
+  border-radius: 0.45rem;
+  padding: 0.42rem 0.9rem;
+  font-family: "Hanken Grotesk", sans-serif;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background-color: $edl-plum;
+    color: $edl-paper !important;
+  }
+}
+
+// Badge categorie sotto il titolo degli articoli/progetti
+.quarto-title .quarto-categories {
+  gap: 0.4rem;
+
+  .quarto-category {
+    background-color: $edl-sage-tint;
+    color: $edl-ink;
+    border: 1px solid $edl-sage-border;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 500;
+    opacity: 1;
+    padding: 0.18rem 0.65rem;
+  }
+}
+
+// Spaziatura tra le pill nella sidebar "Categories" di Projects
+.quarto-listing-category .category {
+  margin-bottom: 0.35rem;
+}
+
+// Callout Note coordinato alla palette (Ottanio anziché blu Bootstrap)
+div.callout-note.callout {
+  border-left-color: $edl-slate;
+  background-color: $edl-sage-tint;
+
+  .callout-header {
+    background-color: rgba($edl-slate, 0.12);
+    color: $edl-ink;
+  }
+
+  .callout-icon::before {
+    filter: hue-rotate(-15deg) saturate(0.75);
+  }
 }

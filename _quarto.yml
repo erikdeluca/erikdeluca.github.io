@@ -2,17 +2,21 @@ project:
   type: website
   output-dir: docs
   resources:
-   - robots.txt
+    - robots.txt
+    - assets/fonts/
+    - assets/logos/
+    - assets/wordmark/
 
 website:
   title: "Erik De Luca"
-  description: "Erik De Luca's personal website. It contains talks, posts and info about a data scientist involved into insurance and biostatistics fields"
+  description: "Erik De Luca's personal website. Statistical modeling, biostatistics, actuarial science, and end-to-end data science."
   site-url: https://erikdeluca.it
-  favicon: "media/logo_3_0.png"
+  favicon: assets/logos/favicon-hex.svg
+  image: assets/logos/og-image.png
+  open-graph: true
   navbar:
     title: false
-    logo: "media/logo2.1 rectangle.png"
-    logo-alt: "Logo with some points in a chart and erik de luca written"
+    logo: medium
     left:
       - href: index.qmd
         text: Home
@@ -26,7 +30,6 @@ website:
       - href: about.qmd
         text: About
   page-footer:
-    background: light
     left: |
       DE LUCA ERIK, P.IVA: IT01401250327 <br>
       Sede legale: Via dei Giardini, 50 - 34146 - Trieste
@@ -35,27 +38,32 @@ website:
       This website is cookie-free · [Public Stats](https://stats.erikdeluca.it){target=_blank} · [Privacy Policy](/privacy.qmd)
     right: |
       This website is built with {{< fa heart title="a heart" >}}, [{{< fa brands github title="GitHub octocat logo" >}}](https://github.com/erikdeluca/erikdeluca.github.io){target=_blank}, [{{< fa brands r-project title="R Project" >}}](https://www.r-project.org/about.html){target=_blank} and [Quarto](https://quarto.org/){target=_blank}
-  # for sharing links  of my website
-  open-graph: true
 
 format:
   html:
-    theme: 
-      - cosmo
-      - styles.scss
-    # mainfont: figtree
-    # titlefont: parkinsans
-    light: minty
-    dark: solar
+    theme:
+      light:
+        - cosmo
+        - brand
+        - styles.scss
+      dark:
+        - darkly
+        - brand
+        - styles-dark.scss
     toc: true
     page-layout: full
     code-fold: true
     df-print: paged
     warnings: false
     lang: en
-    include-in-header: 
-     - analytics.html
-     - schema.html   
+    include-in-header:
+      - analytics.html
+      - schema.html
+
+knitr:
+  opts_chunk:
+    dev: ragg_png
+    dpi: 300
 
 execute:
   freeze: auto

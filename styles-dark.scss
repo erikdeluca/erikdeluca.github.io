@@ -1,0 +1,209 @@
+/*-- scss:defaults --*/
+
+$edl-bg-dark:      #1C191B;
+$edl-bar-dark:     #2D2027; // Navbar & Footer uguali, prugna scuro coordinato
+$edl-bar-border:   #45323C;
+$edl-card-dark:    #252B27; // Card con leggera tinta salvia scura
+$edl-card-hover:   #32242C; // Hover card prugna scuro
+$edl-paper:        #FAF9F8;
+$edl-plum:         #6B3E54;
+$edl-plum-light:   #D8A9BE;
+$edl-slate-light:  #8AB0BC;
+$edl-sage-darkbtn: #35473A;
+$edl-muted-dark:   #B8B0B4;
+$edl-border-dark:  #3A3538;
+
+$body-bg:          $edl-bg-dark;
+$body-color:       $edl-paper;
+$link-color:       $edl-slate-light;
+$navbar-bg:        $edl-bar-dark;
+$navbar-fg:        $edl-paper;
+$navbar-hl:        $edl-plum-light;
+$footer-bg:        $edl-bar-dark;
+$footer-fg:        $edl-muted-dark;
+$code-bg:          #2A2428;
+$code-color:       $edl-plum-light;
+$code-block-bg:    #231F22;
+$btn-border-radius: 0.4rem;
+
+/*-- scss:rules --*/
+
+body.quarto-dark {
+  --bs-body-bg: #{$edl-bg-dark};
+  --bs-body-color: #{$edl-paper};
+  background-color: $edl-bg-dark !important;
+  color: $edl-paper !important;
+}
+
+body.quarto-dark h1,
+body.quarto-dark h2,
+body.quarto-dark h3,
+body.quarto-dark h4,
+body.quarto-dark h5,
+body.quarto-dark h6,
+body.quarto-dark .card-title,
+body.quarto-dark .listing-title {
+  font-family: "Bitter", Georgia, serif;
+  color: $edl-paper;
+  letter-spacing: -0.01em;
+}
+
+body.quarto-dark #quarto-document-content a {
+  color: $edl-slate-light;
+
+  &:hover {
+    color: $edl-plum-light;
+  }
+}
+
+body.quarto-dark .navbar {
+  background-color: $edl-bar-dark !important;
+  border-bottom: 1px solid $edl-bar-border;
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+}
+
+.navbar-brand img,
+.navbar-logo {
+  height: 36px;
+  max-height: 36px;
+  width: auto;
+}
+
+body.quarto-dark .navbar .nav-link,
+body.quarto-dark .navbar .quarto-color-scheme-toggle {
+  color: rgba($edl-paper, 0.9) !important;
+
+  &:hover,
+  &.active {
+    color: $edl-plum-light !important;
+  }
+}
+
+body.quarto-dark .nav-footer {
+  background-color: $edl-bar-dark !important;
+  border-top: 1px solid $edl-bar-border;
+  font-size: 0.88rem;
+  color: $edl-muted-dark;
+
+  a {
+    color: $edl-slate-light;
+    text-decoration: none;
+
+    &:hover {
+      color: $edl-plum-light;
+      text-decoration: underline;
+    }
+  }
+}
+
+body.quarto-dark .quarto-grid-item,
+body.quarto-dark .card {
+  background-color: $edl-card-dark;
+  border: 1px solid $edl-border-dark;
+  border-radius: 0.65rem;
+  color: $edl-paper;
+
+  &:hover {
+    background-color: $edl-card-hover;
+    border-color: $edl-bar-border;
+    transform: translateY(-2px);
+  }
+}
+
+body.quarto-dark .quarto-about-jolla {
+  .about-image {
+    border: 3px solid $edl-plum-light;
+    padding: 3px;
+    background-color: $edl-bg-dark;
+  }
+
+  .about-contents {
+    max-width: 68ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-links {
+    gap: 0.75rem;
+  }
+
+  .about-link {
+    background-color: $edl-sage-darkbtn;
+    color: $edl-paper !important;
+    border: 1px solid transparent !important;
+    border-radius: 0.45rem;
+    padding: 0.5rem 1rem;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-weight: 500;
+    text-decoration: none !important;
+
+    &:hover {
+      background-color: $edl-plum;
+      color: $edl-paper !important;
+    }
+  }
+}
+
+// =========================================================
+// Pulsanti nei contenuti, categorie articolo e callout (Dark)
+// =========================================================
+body.quarto-dark #quarto-document-content a.btn:not(.code-copy-button),
+body.quarto-dark #title-block-header a.btn {
+  background-color: $edl-sage-darkbtn;
+  color: $edl-paper !important;
+  border: 1px solid transparent;
+  border-radius: 0.45rem;
+  padding: 0.42rem 0.9rem;
+  font-family: "Hanken Grotesk", sans-serif;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background-color: $edl-plum;
+    color: $edl-paper !important;
+  }
+}
+
+body.quarto-dark .quarto-title .quarto-categories {
+  gap: 0.4rem;
+
+  .quarto-category {
+    background-color: $edl-card-dark;
+    color: $edl-paper;
+    border: 1px solid $edl-border-dark;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 500;
+    opacity: 1;
+    padding: 0.18rem 0.65rem;
+  }
+}
+
+body.quarto-dark .quarto-listing-category .category,
+body.quarto-dark .listing-categories .listing-category {
+  background-color: $edl-sage-darkbtn;
+  color: $edl-paper;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.7rem;
+  margin-bottom: 0.35rem;
+
+  &:hover,
+  &.active {
+    background-color: $edl-plum;
+    color: $edl-paper;
+  }
+}
+
+body.quarto-dark div.callout-note.callout {
+  border-left-color: $edl-slate-light;
+  background-color: $edl-card-dark;
+
+  .callout-header {
+    background-color: rgba($edl-slate-light, 0.14);
+    color: $edl-paper;
+  }
+}
