@@ -15,7 +15,7 @@ comments:
     mapping: pathname
 ---
 
-[{{< fa brands file-pdf >}} PDF](Analisi_dei_Rifiuti_nei_Comuni_del_FVG.pdf){.btn target="_blank"} [{{< fa brands github >}} Source Code](https://github.com/erikdeluca/Analisi-dei-Rifiuti-nel-FVG){.btn target="_blank"}
+[{{< fa file-pdf >}} PDF](Analisi_dei_Rifiuti_nei_Comuni_del_FVG.pdf){.btn target="_blank"} [{{< fa brands github >}} Source Code](https://github.com/erikdeluca/Analisi-dei-Rifiuti-nel-FVG){.btn target="_blank"}
 
 <!-- ![](copertina.png){width = 50%} -->
 

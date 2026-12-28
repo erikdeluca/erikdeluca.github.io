@@ -1,7 +1,7 @@
 ---
 title: "Erik De Luca"
 image: assets/profile/foto_profilo_az.webp
-2toc: false
+toc: false
 about: 
   template: jolla
   image-shape: round
@@ -19,8 +19,7 @@ about:
       icon: envelope
       href: mailto:info@de-luca.it
       target: _blank
-    - text: ORCID
-      icon: orcid
+    - text: "{{< fa brands orcid >}} ORCID"
       href: https://orcid.org/0009-0009-8259-7974
       target: _blank
     # - text: Resume
