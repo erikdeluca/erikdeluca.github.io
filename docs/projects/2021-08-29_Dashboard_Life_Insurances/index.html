@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-916e1d957aa2e2d21c4002595b1ed413.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-d5e1dc345f5b969719e3e7a1e2a3a62c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-f75d064776310871f62e90abe848e7ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-d5e1dc345f5b969719e3e7a1e2a3a62c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-b1756261746c7c2bbe0fe71e1928077c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-046212cd1005f2b77a9ddf94ebcea674.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-b1756261746c7c2bbe0fe71e1928077c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -91,7 +91,16 @@ ul.task-list li input[type="checkbox"] {
   "@type": "Person",
   "name": "Erik De Luca",
   "url": "https://erikdeluca.it",
-  "jobTitle": "Freelance Biostatistician and Actuary",
+  "image": "https://erikdeluca.it/assets/profile/foto_profilo_az.webp",
+  "email": "mailto:erik@de-luca.it",
+  "jobTitle": "Biostatistician, Actuary, and Data Scientist",
+  "knowsAbout": [
+    "Biostatistics",
+    "Actuarial Science",
+    "Statistical Modeling",
+    "Data Science",
+    "Reproducible Research"
+  ],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Trieste",
@@ -345,9 +354,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">Life Insurance Dashboard</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">Shiny</div>
-    <div class="quarto-category">Life Insurance</div>
     <div class="quarto-category">Actuarial Science</div>
+    <div class="quarto-category">R</div>
+    <div class="quarto-category">Interactive Apps</div>
   </div>
   </div>
 
@@ -382,17 +391,11 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="https://erikdeluca.shinyapps.io/Life-Insurance-Portfolio-Dashboard/" class="btn" target="_blank"><i class="fa-brands fa-r-project" aria-label="r-project"></i> shiny dashboard</a> <a href="https://github.com/erikdeluca/Portafoglio-assicurazioni-vita" class="btn" target="_blank"><i class="fa-brands fa-github" aria-label="github"></i> source code</a></p>
+<p><a href="https://erikdeluca.shinyapps.io/Life-Insurance-Portfolio-Dashboard/" class="btn" target="_blank"><i class="fa-brands fa-r-project" aria-label="r-project"></i> Shiny Dashboard</a> <a href="https://github.com/erikdeluca/Portafoglio-assicurazioni-vita" class="btn" target="_blank"><i class="fa-brands fa-github" aria-label="github"></i> Source Code</a></p>
 <p><br></p>
 <p>This project introduces a Shiny app developed in R, originally crafted in 2020 for a university exam to manage and visualize a homogeneous life insurance portfolio.</p>
 <p>The app allows users to manipulate parameters such as age, premium rates, and mortality tables, providing insights into portfolio performance and risk management.</p>
 <p>In 2023, the project underwent enhancements with improved graphics and function optimization. Further developments in 2025 saw its integration into a comprehensive dashboard using Quarto and Shiny, enriching the user experience and interaction.</p>
-<!-- While still in development, the app is a valuable educational tool, currently available only in Italian, with plans to broaden its accessibility and features in future updates. -->
-<!-- # Motivation -->
-<!-- It doesn't get much better than playing around with data that mean a lot to you. For me, that's my Strava data (yes, I do recognize that that might sound a bit silly) -- I'm fortunate enough to have near-immediate access to some of the greatest hiking trails around (yes, I also recognize that I'm totally biased), and spending my free time romping around our local mountains has been so important for my mental health. *So,* when I was ready to do my first real deep-dive into learning how to build Shiny apps and dashboards, I knew these were the data I needed to use. -->
-<!-- # What's on the dashboard? -->
-<!-- This is very much an ongoing work in-progress, but the first version included a "Gear Garage" for tracking mileage on my hiking boots and bike, an activity heat map of all recorded hikes, bike rides, and walks, visualizations for exploring activity distance and elevation gain, and an interactive table of the raw data. -->
-<!-- There are many more visualizations and features I'd love to add (but have been severely lacking the time to do so). I also still manually retrieve new activities using the Strava API via the [`{rStrava}` package](https://github.com/fawda123/rStrava), but I hope to automate this in the next version. Stay tuned! -->
 <p><br></p>
 <p><img class="img-styling" src="panel.png" alt="Shiny dashboard" width="70%"></p>
 
