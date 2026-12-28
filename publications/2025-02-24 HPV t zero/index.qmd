@@ -19,7 +19,7 @@ comments:
 bibliography: references.bib
 ---
 
-[{{< fa newspaper >}} MDPI Journal](https://www.mdpi.com/2076-393X/13/3/227#){.btn target="_blank"}
+[{{< fa newspaper >}} MDPI Journal](https://www.mdpi.com/2076-393X/13/3/227){.btn target="_blank"}
 
 ## About This Study
 

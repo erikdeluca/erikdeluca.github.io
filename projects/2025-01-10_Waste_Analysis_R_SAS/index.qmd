@@ -3,7 +3,7 @@ title: Statistical Analysis of Urban Waste
 description: |
   An in-depth statistical analysis of urban waste data across municipalities in Friuli-Venezia Giulia for a university exam project.
 date: 2025-01-10
-categories: [SAS, Reporting, PCA, Clustering]
+categories: [Statistical Modeling, R, SAS]
 image: copertina.png
 comments:
   giscus:
@@ -15,7 +15,7 @@ comments:
     mapping: pathname
 ---
 
-[{{< fa brands file-pdf-o >}} PDF](Analisi_dei_Rifiuti_nei_Comuni_del_FVG.pdf){.btn target="_blank"} [{{< fa brands github >}} source code](https://github.com/erikdeluca/Analisi-dei-Rifiuti-nel-FVG){.btn target="_blank"}
+[{{< fa brands file-pdf >}} PDF](Analisi_dei_Rifiuti_nei_Comuni_del_FVG.pdf){.btn target="_blank"} [{{< fa brands github >}} Source Code](https://github.com/erikdeluca/Analisi-dei-Rifiuti-nel-FVG){.btn target="_blank"}
 
 <!-- ![](copertina.png){width = 50%} -->
 

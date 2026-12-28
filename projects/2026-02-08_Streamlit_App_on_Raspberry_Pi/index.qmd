@@ -1,14 +1,14 @@
 ---
-title: Run your own app, in your own server, in an easy way
-subtitle: A cheap, fast and safe way to have your home server
+title: "Self-Hosting a Streamlit App on Raspberry Pi"
+subtitle: "A lightweight, secure, and low-cost home server setup"
 description: |
     Run your containerized app built in Python, within Streamlit, on a Raspberry and get it available for everyone in a safe mode thanks to Cloudflare.
 date: 2026-02-08  
-categories: [Python, Streamlit, Server]  
+categories: [Data Engineering, Python, Interactive Apps] 
 image: model_diagram.png
 comments:
   giscus:
-    repo: erikdeluca/erpikdeluca.github.io
+    repo: erikdeluca/erikdeluca.github.io
     repo-id: R_kgDONcJGag
     category: Announcements
     category-id: DIC_kwDONcJGas4Cmzjk

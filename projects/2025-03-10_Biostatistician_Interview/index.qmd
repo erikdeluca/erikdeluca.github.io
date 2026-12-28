@@ -4,7 +4,7 @@ subtitle: Analysis of an oncological dataset
 description: |
   Analyzing a dataset related to lung cancer patients to demonstrate my skills in data analysis and statistical modeling
 date: 2025-03-10
-categories: [Biostatistics, Survival Analysis, Interview, Revealjs]
+categories: [Biostatistics, Statistical Modeling, R, Slides]
 image: logo.png
 resources:
   - "akkodis interview.html"

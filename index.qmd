@@ -1,6 +1,6 @@
 ---
 title: "Erik De Luca"
-image: media/foto_profilo_az.webp
+image: assets/profile/foto_profilo_az.webp
 2toc: false
 about: 
   template: jolla
@@ -19,15 +19,17 @@ about:
       icon: envelope
       href: mailto:info@de-luca.it
       target: _blank
+    - text: ORCID
+      icon: orcid
+      href: https://orcid.org/0009-0009-8259-7974
+      target: _blank
     # - text: Resume
     #   icon: file-pdf
-    #   href: https://github.com/erikdeluca/erikdeluca.github.io/blob/master/media/CV_ENG_Biostatistician_DS_02_25.pdf
+    #   href: https://github.com/erikdeluca/erikdeluca.github.io/blob/master/assets/CV_ENG_Biostatistician_DS_02_25.pdf
     #   target: _blank
 ---
 
-Hello! I'm Erik De Luca, a freelance biostatistician and actuary.
-I specialize in extracting strategic insights from complex data, providing clients with deep statistical modeling and comprehensive analytical reports.
-But I don't stop at the analysis. With a strong passion for IT, I love automating workflows into robust data pipelines, reducing human error and improving delivery speed.
-Using tools like Python, R, SQL, and Docker, I deploy scalable architectures both on-premise and in the cloud.
-By integrating strict software engineering practices, such as Git versioning and automated testing, I ensure every analytical solution is secure and highly reliable.
-Welcome to my portfolio!
+Hello! I'm Erik De Luca, a biostatistician and actuary specializing in statistical modeling, reproducible research, and end-to-end data science.
+My work spans public health and actuarial analytics, bridging rigorous quantitative methods with solid software engineering.
+Using R, Python, SQL, Docker, and Git, I turn complex analyses into reliable, automated pipelines across on-premise and cloud environments.
+Here you will find my selected projects, publications, and talks.
