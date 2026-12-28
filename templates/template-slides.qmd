@@ -1,0 +1,44 @@
+---
+title: "Statistical Modeling & Reproducible Pipelines"
+subtitle: "Template presentazione — Brand Identity Erik De Luca"
+author: "Erik De Luca"
+date: today
+format:
+  revealjs:
+    theme: [default, brand, slides.scss]
+    slide-number: true
+    logo: assets/logos/hex-edl-plum.svg
+    footer: "Erik De Luca · erikdeluca.it"
+    transition: fade
+    width: 1280
+    height: 720
+    title-slide-attributes:
+      data-background-color: "#DFD3D8"
+---
+
+## Struttura della presentazione
+
+- Sfondo editoriale `#FAF9F8` per la massima leggibilità in sala e su proiettore
+- Titoli in **Bitter**, corpo in **Hanken Grotesk**, codice in **IBM Plex Mono**
+- Monogramma `hex-edl-plum.svg` fisso in basso a destra
+
+::: {.callout-note}
+Usa le slide scure (`#2D2027` o `#6B3E54`) per i divisori di sezione e i take-away finali.
+:::
+
+## Sezione 2: Metodologia {background-color="#2D2027"}
+
+![](assets/logos/hex-edl-paper.svg){fig-align="right" width="140px"}
+
+Slide di stacco scura con variante `hex-edl-paper.svg` ad alto contrasto.
+
+## Esempio codice e formule
+
+$$
+\log(\lambda_{it}) = \beta_0 + \beta_1 x_{it} + u_i
+$$
+
+```r
+library(dplyr)
+df |> summarise(mean_rate = mean(events / exposure))
+```

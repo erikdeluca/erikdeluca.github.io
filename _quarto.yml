@@ -6,6 +6,13 @@ project:
     - assets/fonts/
     - assets/logos/
     - assets/wordmark/
+  render:
+    - "*.qmd"
+    - "projects/**/*.qmd"
+    - "publications/**/*.qmd"
+    - "talks/**/*.qmd"
+    - "!templates/**"
+    - "!LICENSE*"
 
 website:
   title: "Erik De Luca"
