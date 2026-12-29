@@ -1,6 +1,6 @@
 // =========================================================================
 // Erik De Luca — Curriculum Vitae (Typst, Brand-Aligned & ATS-Friendly)
-// Compilazione: quarto typst compile --root . cv/cv.typ assets/cv/Erik_De_Luca_CV.pdf
+// Compilazione: ./cv/build.sh
 // =========================================================================
 
 // Palette brand erikdeluca.it
@@ -26,7 +26,7 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 1.4cm, bottom: 1.5cm, left: 1.5cm, right: 1.5cm),
+  margin: (top: 1.35cm, bottom: 1.45cm, left: 1.45cm, right: 1.45cm),
   footer: context [
     #line(length: 100%, stroke: 0.5pt + edl-hairline)
     #v(-4pt)
@@ -43,36 +43,31 @@
 // Tipografia base
 #set text(
   font: "Hanken Grotesk",
-  size: 9.6pt,
+  size: 9.5pt,
   fill: edl-ink,
   lang: "en",
 )
 
 #set par(
   justify: false,
-  leading: 0.58em,
-  spacing: 0.65em,
+  leading: 0.56em,
+  spacing: 0.6em,
 )
 
 #set list(
   indent: 0.4em,
   body-indent: 0.5em,
-  spacing: 0.42em,
+  spacing: 0.38em,
   marker: text(fill: edl-plum, weight: "bold")[•],
 )
 
 #show link: it => text(fill: edl-slate)[#it]
 
-// Evidenzia automaticamente il tuo nome e il gruppo ESPRIT in bibliografia
-#show "E. De Luca": strong
-#show "De Luca, E.": strong
-#show "ESPRIT Study Collaboration Group": strong
-
 // Helper strutturali (colonna singola, lineari per i parser ATS)
 #let cv-section(title) = {
-  v(0.85em)
+  v(0.75em)
   block(breakable: false, sticky: true)[
-    #text(font: "Bitter", size: 12pt, weight: "bold", fill: edl-plum)[#upper(title)]
+    #text(font: "Bitter", size: 11.8pt, weight: "bold", fill: edl-plum)[#upper(title)]
     #v(-0.45em)
     #line(length: 100%, stroke: 1.1pt + edl-plum-tint)
     #v(0.15em)
@@ -85,9 +80,9 @@
       columns: (1fr, auto),
       column-gutter: 8pt,
       align: (left + bottom, right + bottom),
-      text(font: "Bitter", size: 10.3pt, weight: "semibold", fill: edl-ink)[#role],
+      text(font: "Bitter", size: 10.1pt, weight: "semibold", fill: edl-ink)[#role],
       if period != none {
-        text(font: "IBM Plex Mono", size: 8.3pt, fill: edl-muted)[#period]
+        text(font: "IBM Plex Mono", size: 8.2pt, fill: edl-muted)[#period]
       },
     )
     #if org != none or location != none [
@@ -97,17 +92,33 @@
         column-gutter: 8pt,
         align: (left + top, right + top),
         if org != none {
-          text(size: 9.4pt, weight: "semibold", fill: edl-slate)[#org]
+          text(size: 9.2pt, weight: "semibold", fill: edl-slate)[#org]
         },
         if location != none {
-          text(size: 8.8pt, style: "italic", fill: edl-muted)[#location]
+          text(size: 8.6pt, style: "italic", fill: edl-muted)[#location]
         },
       )
     ]
-    #v(0.15em)
+    #v(0.12em)
     #body
   ]
-  v(0.55em)
+  v(0.45em)
+}
+
+// Helper pubblicazioni (evita il troncamento "et al." di IEEE e rende il DOI cliccabile)
+#let cv-pub(year, authors, title, venue, doi) = {
+  block(breakable: false)[
+    #grid(
+      columns: (2.6em, 1fr),
+      column-gutter: 6pt,
+      align: (left + top, left + top),
+      text(font: "IBM Plex Mono", size: 8.2pt, weight: "semibold", fill: edl-plum)[#year],
+      [
+        #authors. "#title," #emph[#venue]. DOI: #link("https://doi.org/" + doi)[#doi].
+      ],
+    )
+  ]
+  v(0.35em)
 }
 
 // =========================================================================
@@ -121,7 +132,7 @@
       #link("https://erikdeluca.it")[#text(fill: edl-ink)[Erik De Luca]]
     ]
     #v(-0.45em)
-    #text(font: "Hanken Grotesk", size: 10.8pt, weight: "semibold", fill: edl-plum)[
+    #text(font: "Hanken Grotesk", size: 10.6pt, weight: "semibold", fill: edl-plum)[
       Biostatistician · Actuary · Data Scientist
     ]
   ],
@@ -130,32 +141,36 @@
 
 #v(0.2em)
 
-// Barra contatti testuale (100% leggibile dagli ATS, link cliccabili)
-#let contact-items = (
+// Contatti divisi su 2 righe pulite (nessun URL spezzato a capo)
+#let contact-row-1 = (
   if contact-address != none { contact-address } else { "Trieste, Italy" },
   link("mailto:" + contact-email)[#contact-email],
   if contact-phone != none { link("tel:" + contact-phone.replace(" ", ""))[#contact-phone] },
+).filter(x => x != none)
+
+#let contact-row-2 = (
   link("https://erikdeluca.it")[erikdeluca.it],
   link("https://linkedin.com/in/erikdeluca")[linkedin.com/in/erikdeluca],
   link("https://github.com/erikdeluca")[github.com/erikdeluca],
   link("https://orcid.org/0009-0009-8259-7974")[ORCID: 0009-0009-8259-7974],
-).filter(x => x != none)
+)
 
-#text(size: 8.6pt, fill: edl-muted)[
-  #contact-items.join(text(fill: edl-plum)[ · ])
+#text(size: 8.5pt, fill: edl-muted)[
+  #contact-row-1.join(text(fill: edl-plum)[ · ]) \
+  #contact-row-2.join(text(fill: edl-plum)[ · ])
 ]
 
-#v(0.55em)
+#v(0.5em)
 
 // Summary box editoriale
 #block(
   width: 100%,
   fill: edl-sage-tint.lighten(25%),
   stroke: (left: 2.5pt + edl-plum),
-  inset: (x: 10pt, y: 7pt),
+  inset: (x: 10pt, y: 6.5pt),
   radius: (right: 3pt),
 )[
-  #text(size: 9.4pt, fill: edl-ink)[
+  #text(size: 9.3pt, fill: edl-ink)[
     Biostatistician and actuary with strong expertise in statistical modeling, automated data pipelines, and reproducible reporting, bringing analytical solutions autonomously from research and development to production.
   ]
 ]
@@ -166,25 +181,34 @@
 #cv-section("Experience")
 
 #cv-entry(
+  "Biostatistician",
+  org: "ASUGI - Giuliano Isontina University Health Authority",
+  period: "November 2026 - Present",
+  location: "Trieste, Italy (Hybrid)",
+)[
+  - Lead biostatistical analysis and data engineering in *R* for the *PROTECT Project*, a retrospective cohort study focused on cardiovascular secondary prevention.
+  - Design reproducible data pipelines for cleaning, linking, and modeling longitudinal clinical cohort data.
+]
+
+#cv-entry(
   "Actuary - Motor Pricing",
   org: "Allianz S.p.A.",
-  period: "July 2025 - Present",
+  period: "July 2025 - October 2026",
   location: "Trieste, Italy",
 )[
-  - Develop technical analyses across the entire tariff process, including data preparation, rate requirement analysis, statistical modeling, and scenario testing to evaluate the impact of different tariffs on portfolio performance.
-  - Perform GLM pricing analyses using actuarial software (Emblem) and *Python*, integrating analytical workflows with *cloud* computing and storage.
-  - Produce KPI reports and ensure the accuracy, reproducibility, and quality of models and analyses.
+  - Independently developed technical analyses across the entire tariff process, including data preparation, overall rate requirement analysis, risk and behavioral modeling, and scenario testing to evaluate portfolio impact.
+  - Performed GLM pricing analyses using Emblem, *Python*, and *SAS*, integrating workflows with *cloud* computing and storage.
+  - Produced KPI reports, assessed model accuracy and quality, and independently developed Fleets and Automotive quotes.
 ]
 
 #cv-entry(
   "Biostatistician",
   org: "ASUFC - Central Friuli Health Authority (SOC Accreditation, Quality and Clinical Risk)",
-  period: "August 2023 - November 2024",
-  location: "Udine, Italy (Full Remote)",
+  period: "August 2023 - December 2024",
+  location: "Udine, Italy (Hybrid)",
 )[
-  - Developed and implemented survey *data modeling pipelines in R*, incorporating weighted regression, missing value imputation, and stratified analysis of sociodemographic factors.
-  - Generated statistical reports for medical research papers, including data visualizations, summary tables, hypothesis tests, and regression models.
-  - Co-authored scientific articles published in peer-reviewed medical journals.
+  - Developed survey *data modeling pipelines in R* for HPV awareness studies, implementing missing value imputation, stratified demographic analyses, non-parametric tests (Kruskal-Wallis, McNemar), and zero-inflated quasi-Poisson regression models.
+  - Generated statistical reports, visualizations, and tables for medical research papers, co-authoring peer-reviewed publications.
 ]
 
 #cv-entry(
@@ -236,7 +260,7 @@
 #cv-section("Skills & Languages")
 
 - *Programming & Data Science:* R (tidyverse, tidymodels, Shiny, ggplot2), Python, SQL, SAS.
-- *Actuarial & Statistical Methods:* GLMs, survival analysis, Hidden Markov Models, loss reserving, bootstrapping, portfolio optimization.
+- *Actuarial & Statistical Methods:* GLMs, survival analysis, Hidden Markov Models, zero-inflated regression, loss reserving, bootstrapping, portfolio optimization.
 - *Engineering & Reporting:* Docker, Git, GitHub, Quarto, Typst, Emblem, ResQ, automated pipelines and cloud workflows.
 - *Languages:* Italian (Native) · Spanish (C1, Proficient) · English (B2/C1, Upper-Intermediate/Advanced).
 
@@ -280,4 +304,26 @@
 // =========================================================================
 #cv-section("Publications")
 
-#bibliography("publications.bib", title: none, full: true, style: "ieee")
+#cv-pub(
+  "2025",
+  [Brunelli, L., Valent, F., Comar, M., Suligoi, B., Salfa, M. C., Gianfrilli, D., Sesti, F., Capra, G., Casuccio, A., *De Luca, E.*, et al.],
+  "Knowledge About HPV and the HPV Vaccine: Observational Study on a Convenience Sample of Adolescents from Select Schools in Three Regions in Italy",
+  "Vaccines, 13(3), 227",
+  "10.3390/vaccines13030227",
+)
+
+#cv-pub(
+  "2024",
+  [Gazzetta, S., Brunelli, L., Comar, M., Suligoi, B., Salfa, M. C., Gianfrilli, D., Sesti, F., Casuccio, A., Ferro, P., & *ESPRIT Study Collaboration Group*],
+  "ESPRIT study, analysis of the results of the pre-intervention survey in upper secondary schools",
+  "European Journal of Public Health, 34(Suppl. 3), ckae144.1912",
+  "10.1093/eurpub/ckae144.1912",
+)
+
+#cv-pub(
+  "2024",
+  [Brunelli, L., Valent, F., Comar, M., Suligoi, B., Salfa, M. C., Gianfrilli, D., Sesti, F., Restivo, V., Casuccio, A., & *ESPRIT Study Collaboration Group*],
+  "Study protocol for a pre/post study on knowledge, attitudes and behaviors regarding STIs and in particular HPV among Italian adolescents, teachers, and parents in secondary schools",
+  "Frontiers in Public Health, 12, 1414631",
+  "10.3389/fpubh.2024.1414631",
+)
