@@ -22,10 +22,9 @@ about:
     - text: "{{< fa brands orcid >}} ORCID"
       href: https://orcid.org/0009-0009-8259-7974
       target: _blank
-    # - text: Resume
-    #   icon: file-pdf
-    #   href: https://github.com/erikdeluca/erikdeluca.github.io/blob/master/assets/CV_ENG_Biostatistician_DS_02_25.pdf
-    #   target: _blank
+    - text: "{{< fa file-pdf >}} CV"
+      href: assets/cv/Erik_De_Luca_CV.pdf
+      target: _blank
 ---
 
 Hello! I'm Erik De Luca, a biostatistician and actuary specializing in statistical modeling, reproducible research, and end-to-end data science.

@@ -20,3 +20,7 @@
 .venv/
 uv.lock
 _templates-build/
+
+# Dati privati del CV (mai su Git)
+cv/private.env
+cv/*_private.pdf
