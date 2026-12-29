@@ -26,7 +26,7 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 1.35cm, bottom: 1.45cm, left: 1.45cm, right: 1.45cm),
+  margin: (top: 1.5cm, bottom: 1.55cm, left: 1.5cm, right: 1.5cm),
   footer: context [
     #line(length: 100%, stroke: 0.5pt + edl-hairline)
     #v(-4pt)
@@ -40,24 +40,24 @@
   ],
 )
 
-// Tipografia base
+// Tipografia base (spaziatura ariosa e bilanciata su 2 pagine)
 #set text(
   font: "Hanken Grotesk",
-  size: 9.5pt,
+  size: 9.7pt,
   fill: edl-ink,
   lang: "en",
 )
 
 #set par(
   justify: false,
-  leading: 0.56em,
-  spacing: 0.6em,
+  leading: 0.65em,
+  spacing: 0.72em,
 )
 
 #set list(
   indent: 0.4em,
   body-indent: 0.5em,
-  spacing: 0.38em,
+  spacing: 0.48em,
   marker: text(fill: edl-plum, weight: "bold")[•],
 )
 
@@ -65,12 +65,12 @@
 
 // Helper strutturali (colonna singola, lineari per i parser ATS)
 #let cv-section(title) = {
-  v(0.75em)
+  v(1.05em)
   block(breakable: false, sticky: true)[
-    #text(font: "Bitter", size: 11.8pt, weight: "bold", fill: edl-plum)[#upper(title)]
-    #v(-0.45em)
+    #text(font: "Bitter", size: 12pt, weight: "bold", fill: edl-plum)[#upper(title)]
+    #v(-0.42em)
     #line(length: 100%, stroke: 1.1pt + edl-plum-tint)
-    #v(0.15em)
+    #v(0.25em)
   ]
 }
 
@@ -80,45 +80,45 @@
       columns: (1fr, auto),
       column-gutter: 8pt,
       align: (left + bottom, right + bottom),
-      text(font: "Bitter", size: 10.1pt, weight: "semibold", fill: edl-ink)[#role],
+      text(font: "Bitter", size: 10.3pt, weight: "semibold", fill: edl-ink)[#role],
       if period != none {
-        text(font: "IBM Plex Mono", size: 8.2pt, fill: edl-muted)[#period]
+        text(font: "IBM Plex Mono", size: 8.3pt, fill: edl-muted)[#period]
       },
     )
     #if org != none or location != none [
-      #v(-0.35em)
+      #v(-0.32em)
       #grid(
         columns: (1fr, auto),
         column-gutter: 8pt,
         align: (left + top, right + top),
         if org != none {
-          text(size: 9.2pt, weight: "semibold", fill: edl-slate)[#org]
+          text(size: 9.3pt, weight: "semibold", fill: edl-slate)[#org]
         },
         if location != none {
-          text(size: 8.6pt, style: "italic", fill: edl-muted)[#location]
+          text(size: 8.7pt, style: "italic", fill: edl-muted)[#location]
         },
       )
     ]
-    #v(0.12em)
+    #v(0.18em)
     #body
   ]
-  v(0.45em)
+  v(0.75em)
 }
 
-// Helper pubblicazioni (evita il troncamento "et al." di IEEE e rende il DOI cliccabile)
+// Helper pubblicazioni (evita "et al." nascosti e doppi punti)
 #let cv-pub(year, authors, title, venue, doi) = {
   block(breakable: false)[
     #grid(
       columns: (2.6em, 1fr),
       column-gutter: 6pt,
       align: (left + top, left + top),
-      text(font: "IBM Plex Mono", size: 8.2pt, weight: "semibold", fill: edl-plum)[#year],
+      text(font: "IBM Plex Mono", size: 8.3pt, weight: "semibold", fill: edl-plum)[#year],
       [
-        #authors. "#title," #emph[#venue]. DOI: #link("https://doi.org/" + doi)[#doi].
+        #authors "#title," #emph[#venue]. DOI: #link("https://doi.org/" + doi)[#doi].
       ],
     )
   ]
-  v(0.35em)
+  v(0.45em)
 }
 
 // =========================================================================
@@ -131,17 +131,17 @@
     #text(font: "Bitter", size: 22pt, weight: "bold", fill: edl-ink)[
       #link("https://erikdeluca.it")[#text(fill: edl-ink)[Erik De Luca]]
     ]
-    #v(-0.45em)
-    #text(font: "Hanken Grotesk", size: 10.6pt, weight: "semibold", fill: edl-plum)[
+    #v(-0.42em)
+    #text(font: "Hanken Grotesk", size: 10.8pt, weight: "semibold", fill: edl-plum)[
       Biostatistician · Actuary · Data Scientist
     ]
   ],
   image("/assets/logos/favicon-hex.svg", width: 28pt),
 )
 
-#v(0.2em)
+#v(0.25em)
 
-// Contatti divisi su 2 righe pulite (nessun URL spezzato a capo)
+// Contatti divisi su 2 righe pulite
 #let contact-row-1 = (
   if contact-address != none { contact-address } else { "Trieste, Italy" },
   link("mailto:" + contact-email)[#contact-email],
@@ -155,22 +155,22 @@
   link("https://orcid.org/0009-0009-8259-7974")[ORCID: 0009-0009-8259-7974],
 )
 
-#text(size: 8.5pt, fill: edl-muted)[
+#text(size: 8.6pt, fill: edl-muted)[
   #contact-row-1.join(text(fill: edl-plum)[ · ]) \
   #contact-row-2.join(text(fill: edl-plum)[ · ])
 ]
 
-#v(0.5em)
+#v(0.6em)
 
 // Summary box editoriale
 #block(
   width: 100%,
   fill: edl-sage-tint.lighten(25%),
   stroke: (left: 2.5pt + edl-plum),
-  inset: (x: 10pt, y: 6.5pt),
+  inset: (x: 10pt, y: 7pt),
   radius: (right: 3pt),
 )[
-  #text(size: 9.3pt, fill: edl-ink)[
+  #text(size: 9.5pt, fill: edl-ink)[
     Biostatistician and actuary with strong expertise in statistical modeling, automated data pipelines, and reproducible reporting, bringing analytical solutions autonomously from research and development to production.
   ]
 ]
@@ -262,7 +262,7 @@
 - *Programming & Data Science:* R (tidyverse, tidymodels, Shiny, ggplot2), Python, SQL, SAS.
 - *Actuarial & Statistical Methods:* GLMs, survival analysis, Hidden Markov Models, zero-inflated regression, loss reserving, bootstrapping, portfolio optimization.
 - *Engineering & Reporting:* Docker, Git, GitHub, Quarto, Typst, Emblem, ResQ, automated pipelines and cloud workflows.
-- *Languages:* Italian (Native) · Spanish (C1, Proficient) · English (B2/C1, Upper-Intermediate/Advanced).
+- *Languages:* Italian (Native) · Spanish (C1) · English (B2).
 
 // =========================================================================
 // SELECTED PROJECTS
@@ -314,7 +314,7 @@
 
 #cv-pub(
   "2024",
-  [Gazzetta, S., Brunelli, L., Comar, M., Suligoi, B., Salfa, M. C., Gianfrilli, D., Sesti, F., Casuccio, A., Ferro, P., & *ESPRIT Study Collaboration Group*],
+  [Gazzetta, S., Brunelli, L., Comar, M., Suligoi, B., Salfa, M. C., Gianfrilli, D., Sesti, F., Casuccio, A., Ferro, P., & *ESPRIT Study Collaboration Group*.],
   "ESPRIT study, analysis of the results of the pre-intervention survey in upper secondary schools",
   "European Journal of Public Health, 34(Suppl. 3), ckae144.1912",
   "10.1093/eurpub/ckae144.1912",
@@ -322,7 +322,7 @@
 
 #cv-pub(
   "2024",
-  [Brunelli, L., Valent, F., Comar, M., Suligoi, B., Salfa, M. C., Gianfrilli, D., Sesti, F., Restivo, V., Casuccio, A., & *ESPRIT Study Collaboration Group*],
+  [Brunelli, L., Valent, F., Comar, M., Suligoi, B., Salfa, M. C., Gianfrilli, D., Sesti, F., Restivo, V., Casuccio, A., & *ESPRIT Study Collaboration Group*.],
   "Study protocol for a pre/post study on knowledge, attitudes and behaviors regarding STIs and in particular HPV among Italian adolescents, teachers, and parents in secondary schools",
   "Frontiers in Public Health, 12, 1414631",
   "10.3389/fpubh.2024.1414631",
