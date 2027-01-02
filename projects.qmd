@@ -1,6 +1,6 @@
 ---
 title: Projects
-subtitle: Some projects where I have worked on
+subtitle: Selected projects in statistical modeling, actuarial analytics, and data science.
 listing:
   contents: projects
   feed: true
@@ -19,10 +19,8 @@ toc: false
 ---
 
 ::: {.callout-note collapse=true}
-I'm still working on transfer my past project to this website. In the meanwhile you can find other projects in:
+I am gradually migrating my past projects to this website. Meanwhile, you can explore additional work on:
 
--   [Rpubs](https://rpubs.com/erik4399)
-
--   [Github](https://github.com/erikdeluca)
-
+- [RPubs](https://rpubs.com/erik4399)
+- [GitHub](https://github.com/erikdeluca)
 :::

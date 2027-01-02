@@ -1,6 +1,6 @@
 ---
 title: "Publications and Talks"
-subtitle: "Scientific papers and talks where I worked on"
+subtitle: "Peer-reviewed publications, research studies, and technical talks."
 toc: false
 listing:
   - id: publications_id

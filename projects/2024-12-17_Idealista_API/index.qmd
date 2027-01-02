@@ -1,10 +1,11 @@
 ---
-title: "Idealista: housing sale in Trieste"
+title: "Idealista: Housing Sales in Trieste"
+description: |
+  This project aims to download all the ads of houses for sale in Trieste from the Idealista website and conduct a preliminary analysis of the data.
 # author: Erik De Luca
 date: "2024-12-17"
-categories: [API, Real Estate, R, Idealista, Leaflet]
+categories: [Data Engineering, Statistical Modeling, R, Interactive Apps]
 image: logo_Idealista_API_2.webp
-draft: false
 editor: 
   markdown: 
     wrap: sentence
@@ -19,7 +20,7 @@ comments:
 ---
 
 The aim of this project is to download all the ads of houses for sale in Trieste from the Idealista website and conduct a preliminary analysis of the data.
-Moreover, we will create a map with the location of the houses for sale, to get an idea of the distribution of the ads and their prices in the city.
+Moreover, we will create a map with the location of the houses for sale, to get an idea of the distribution of the ads and their prices in each neighborhood.
 
 ## Get the Data
 
@@ -52,8 +53,6 @@ root_project <- "projects/2024-12-17_Idealista_API"
 
 
 theme_set(theme_minimal())
-
-thematic::thematic_rmd()
 ```
 
 To access the idealista APIs we need to obtain the credentials.

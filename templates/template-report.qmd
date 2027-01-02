@@ -1,0 +1,44 @@
+---
+title: "Statistical Analysis Report"
+subtitle: "Template di riferimento — Brand Identity Erik De Luca"
+author: "Erik De Luca"
+date: today
+format:
+  typst:
+    toc: true
+    number-sections: true
+    mainfont: "Hanken Grotesk"
+    monofont: "IBM Plex Mono"
+    fontsize: 10.5pt
+    include-in-header:
+      - edl-report.typ
+execute:
+  echo: false
+  warning: false
+---
+
+```{=typst}
+#set page(background: none)
+```
+
+## Executive Summary
+
+Questo report verifica l'applicazione di `_brand.yml` sul motore **Typst** con i font locali `Bitter`, `Hanken Grotesk` e `IBM Plex Mono`.
+
+::: {.callout-note}
+## Nota metodologica
+I colori primari (`#6B3E54` Prugna, `#2F6B7E` Ottanio, `#4A7856` Salvia) garantiscono leggibilità elevata sia a schermo sia in stampa.
+:::
+
+## Modello e risultati
+
+| Parametro | Stima | SE | p-value |
+| :--- | ---: | ---: | ---: |
+| Intercetta ($\beta_0$) | 1.42 | 0.18 | < 0.001 |
+| Età ($\beta_1$) | 0.03 | 0.01 | 0.004 |
+| Esposizione ($\beta_2$) | -0.27 | 0.09 | 0.003 |
+
+```r
+fit <- glm(y ~ age + exposure, family = poisson(), data = df)
+summary(fit)
+```

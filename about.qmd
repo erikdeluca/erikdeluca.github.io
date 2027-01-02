@@ -1,17 +1,23 @@
 ---
-title: "About me"
-website:
-  toc: true
+title: "About"
+toc: false
 ---
 
-My professional journey is built on a strong background in statistics and actuarial techniques. While my roots lie in highly complex sectors like public health analytics, insurance motor pricing, and quantitative finance, today I partner primarily with Small and Medium Enterprises (SMEs) across diverse industries. Operating as an end-to-end, solo consultant, I provide agile solutions—meaning I personally take charge of your data challenges from the initial analysis to the final, ready-to-use product, with zero corporate bottlenecks.
+My work sits at the intersection of statistical research, actuarial science, and software engineering.
+Trained in statistics and actuarial methods, I built my foundation in demanding domains such as public health analytics, motor insurance pricing, and quantitative finance.
+Alongside research, I partner with Small and Medium Enterprises (SMEs) as an independent, end-to-end consultant, taking direct ownership of data projects from exploratory analysis and modeling to the final production-ready solution, without corporate bottlenecks.
 
-Extracting insights, however, is only half the equation. Driven by a deep passion for IT and software engineering, I bridge the gap between pure statistics and modern data infrastructure. I specialize in managing large-scale data environments—having comfortably handled databases exceeding 200GB and 20 million records—and automating tedious workflows into beautiful, seamless pipelines. In past projects, I have successfully engineered data solutions that reduced week-long manual procedures down to just 20 minutes of automated processing.
+Methodological rigor, however, is only half the equation.
+Driven by a strong passion for IT and reproducible computing, I bridge the gap between pure statistics and modern data infrastructure.
+I work comfortably with large-scale data environments, having managed databases exceeding 200 GB and 20 million records, and I design automated pipelines that replace fragile manual steps.
+In past projects, this approach reduced week-long manual reporting procedures down to 20 minutes of automated execution.
 
-My technical stack includes Python, R, SQL, and Docker, allowing me to design and deploy scalable architectures both on-premise and in cloud environments. To guarantee that every project is secure, maintainable, and production-ready, I integrate strict IT best practices into my daily workflow, including version control with Git and GitHub, automated testing, and structured releases.
+My core technical stack includes R, Python, SQL, and Docker, enabling me to build and deploy scalable architectures both on-premise and in the cloud.
+To ensure every analysis and system remains transparent, secure, and maintainable over time, I apply software engineering best practices across my workflow, including Git version control, automated testing, and structured releases.
 
-Beyond technical execution, I bring a strong entrepreneurial mindset to my projects. Having actively participated in several startup competitions, I am trained to look beyond the code and align technical solutions directly with concrete business goals and real market needs. 
+Beyond methodology and code, I bring a practical, entrepreneurial perspective shaped by participating in several startup competitions.
+That experience trained me to look past the model itself and align quantitative work with clear scientific or business objectives.
 
-When I’m not immersed in code, models, and numbers, I love to disconnect by indulging in travel, craft beer brewing, and practicing judo. 
+Outside of research, code, and numbers, I enjoy traveling, brewing craft beer, climbing and practicing judo.
 
-Whether you need advanced statistical modeling, a robust data pipeline, or a dedicated technical partner to solve your business bottlenecks, I'm here to help you get the most out of your data. Let's build something great together!
+If you are interested in collaborating on a research study, statistical modeling, or an end-to-end data pipeline, feel free to reach out at [info@de-luca.it](mailto:info@de-luca.it) or connect via [LinkedIn](https://www.linkedin.com/in/erikdeluca/), [GitHub](https://github.com/erikdeluca), and [ORCID](https://orcid.org/0009-0009-8259-7974).

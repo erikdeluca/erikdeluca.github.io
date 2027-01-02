@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" role="img" aria-label="EDL Hex Logo - Plum">
+  <defs>
+    <clipPath id="hex-inner-plum">
+      <polygon points="100,16 185.7,65.5 185.7,164.5 100,214 14.3,164.5 14.3,65.5" />
+    </clipPath>
+    <clipPath id="tail-clip-plum">
+      <rect x="135" y="40" width="50" height="82" />
+    </clipPath>
+  </defs>
+
+  
+  <polygon points="100,6 194.4,60.5 194.4,169.5 100,224 5.6,169.5 5.6,60.5" fill="#6B3E54" stroke="#4D2B3C" stroke-width="6.5" stroke-linejoin="miter" />
+
+  
+  <polygon points="100,16 185.7,65.5 185.7,164.5 100,214 14.3,164.5 14.3,65.5" fill="none" stroke="#FAF9F8" stroke-width="1" opacity="0.22" />
+
+  <g clip-path="url(#hex-inner-plum)">
+    
+    <g stroke="#FAF9F8" stroke-width="0.7" opacity="0.14">
+      <line x1="24" y1="62" x2="176" y2="62" />
+      <line x1="24" y1="81" x2="176" y2="81" />
+      <line x1="24" y1="100" x2="176" y2="100" />
+      <line x1="100" y1="44" x2="100" y2="120" stroke-dasharray="2.5,2.5" opacity="0.9" />
+    </g>
+
+    
+    <path d="M 28,120 C 68,120 80,54 100,54 C 120,54 132,120 172,120 Z" fill="#FAF9F8" fill-opacity="0.12" />
+
+    
+    <path d="M 28,120 C 68,120 80,54 100,54 C 120,54 132,120 172,120 Z" fill="#8AB0BC" fill-opacity="0.78" clip-path="url(#tail-clip-plum)" />
+
+    
+    <line x1="135" y1="97" x2="135" y2="120" stroke="#FAF9F8" stroke-width="1.1" opacity="0.75" />
+
+    
+    <path d="M 28,120 C 68,120 80,54 100,54 C 120,54 132,120 172,120" fill="none" stroke="#FAF9F8" stroke-width="2.6" stroke-linecap="round" />
+
+    
+    <line x1="26" y1="120" x2="174" y2="120" stroke="#FAF9F8" stroke-width="1" opacity="0.5" />
+    <g stroke="#FAF9F8" stroke-width="1.25" stroke-linecap="round" opacity="0.72">
+      <line x1="45" y1="120" x2="45" y2="125.5" />
+      <line x1="66" y1="120" x2="66" y2="125.5" />
+      <line x1="78" y1="120" x2="78" y2="125.5" />
+      <line x1="86" y1="120" x2="86" y2="125.5" />
+      <line x1="92" y1="120" x2="92" y2="125.5" />
+      <line x1="97" y1="120" x2="97" y2="125.5" />
+      <line x1="101" y1="120" x2="101" y2="125.5" />
+      <line x1="105" y1="120" x2="105" y2="125.5" />
+      <line x1="111" y1="120" x2="111" y2="125.5" />
+      <line x1="118" y1="120" x2="118" y2="125.5" />
+      <line x1="128" y1="120" x2="128" y2="125.5" />
+    </g>
+    
+    <g stroke="#8AB0BC" stroke-width="1.35" stroke-linecap="round">
+      <line x1="141" y1="120" x2="141" y2="125.5" />
+      <line x1="155" y1="120" x2="155" y2="125.5" />
+    </g>
+  </g>
+
+  
+  <text x="100" y="164" text-anchor="middle" font-family="Bitter, Georgia, serif" font-weight="700" font-size="40" letter-spacing="4" fill="#FAF9F8">EDL</text>
+  <text x="100" y="185" text-anchor="middle" font-family="&#39;IBM Plex Mono&#39;, monospace" font-weight="400" font-size="10.5" fill="#E8EFE9" opacity="0.9">erikdeluca.it</text>
+</svg>

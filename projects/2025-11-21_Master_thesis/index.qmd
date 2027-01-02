@@ -4,11 +4,11 @@ subtitle: Master Thesis Project
 description: |
   Using advanced HMM-GLM models to predict the number of donations made by a blood donor in the upcoming year based on previous donation history and the demographic informations available, as age and sex.
 date: 2025-11-21  
-categories: [Biostatistics, R, Python, Revealjs]  
+categories: [Biostatistics, Statistical Modeling, R, Python, Slides]
 image: model_diagram.png
 comments:
   giscus:
-    repo: erikdeluca/erpikdeluca.github.io
+    repo: erikdeluca/erikdeluca.github.io
     repo-id: R_kgDONcJGag
     category: Announcements
     category-id: DIC_kwDONcJGas4Cmzjk
