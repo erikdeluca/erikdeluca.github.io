@@ -241,7 +241,7 @@
   period: "September 2022 - October 2025",
   location: "Trieste, Italy",
 )[
-  - *Master's thesis on blood donation forecasting*: Developed a Hidden Markov Model with Generalized Linear Model emission probabilities, incorporating priors on transition and initial probabilities to combine Bayesian and frequentist approaches. Integrated the model into an online dashboard and presented the results at several national conferences.
+  - *Master's thesis on blood donation forecasting*: Developed a Hidden Markov Model with Generalized Linear Model emission probabilities, incorporating priors on transition and initial probabilities to combine Bayesian and frequentist approaches. Integrated the model into an online dashboard and presented the results at national conferences.
   - *Erasmus programme (University of Málaga, Spain)*: Completed actuarial and financial coursework in Spanish, strengthening statistical and analytical skills in a multicultural environment.
 ]
 
@@ -259,9 +259,9 @@
 // =========================================================================
 #cv-section("Skills & Languages")
 
-- *Programming & Data Science:* R (tidyverse, tidymodels, Shiny, ggplot2), Python, SQL, SAS.
-- *Actuarial & Statistical Methods:* GLMs, survival analysis, Hidden Markov Models, zero-inflated regression, loss reserving, bootstrapping, portfolio optimization.
-- *Engineering & Reporting:* Docker, Git, GitHub, Quarto, Typst, Emblem, ResQ, automated pipelines and cloud workflows.
+- *Programming & Data Science:* R (tidyverse, tidymodels, shiny, gt, renv, duckdb, ...), Python, SQL, SAS.
+- *Actuarial & Statistical Methods:* GLMs, GAMs, Machine Learning, survival analysis, Hidden Markov Models, zero-inflated regression, loss reserving, bootstrapping, portfolio optimization.
+- *Engineering & Reporting:* Docker, Git, GitHub, Quarto, Typst, Radar, Emblem, ResQ, automated pipelines and cloud workflows (Azure and Databricks).
 - *Languages:* Italian (Native) · Spanish (C1) · English (B2).
 
 // =========================================================================
