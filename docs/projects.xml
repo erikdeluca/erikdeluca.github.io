@@ -17,32 +17,7 @@
 <width>144</width>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sat, 07 Feb 2026 23:00:00 GMT</lastBuildDate>
-<item>
-  <title>Self-Hosting a Streamlit App on Raspberry Pi</title>
-  <link>https://erikdeluca.it/projects/2026-02-08_Streamlit_App_on_Raspberry_Pi/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="intro" class="level2">
-<h2 class="anchored" data-anchor-id="intro">Intro</h2>
-<p>When I was buildings app and dashboard in R, with Shiny and Quarto, I was struggling that my product should run in an external server of someone else. Such that, my data were/are stored in servers which I don’t know where they phsyical are. For a reliable chooise, I’m currently hosting my website on Github Pages, but it has some costraints: first of all that it allows only static web sites, so forget of beatiful and dinamicalm dashboards. So, I decided to setup a own server, that at the end could be just your old laptop or, as in my case, a cheap Raspberry Pi 5.</p>
-<p>In this article, I’m going to show how I configured and built everything. Starting</p>
-
-
-</section>
-
- ]]></description>
-  <category>Data Engineering</category>
-  <category>Python</category>
-  <category>Interactive Apps</category>
-  <guid>https://erikdeluca.it/projects/2026-02-08_Streamlit_App_on_Raspberry_Pi/</guid>
-  <pubDate>Sat, 07 Feb 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://erikdeluca.it/projects/2026-02-08_Streamlit_App_on_Raspberry_Pi/model_diagram.png" medium="image" type="image/png"/>
-</item>
+<lastBuildDate>Thu, 20 Nov 2025 23:00:00 GMT</lastBuildDate>
 <item>
   <title>Blood Donors Prediction</title>
   <link>https://erikdeluca.it/projects/2025-11-21_Master_thesis/</link>
